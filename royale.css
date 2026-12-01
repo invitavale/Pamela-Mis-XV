@@ -509,3 +509,5 @@ html.intro-done .hero-text>:nth-child(4){animation-delay:4.8s}
 .itin .ti{grid-template-columns:1fr 36px 1fr}
 .itin .ti .ic{width:100px;height:100px}
 .itin .ti .ic img{max-width:78px;max-height:76px}
+/* v9: íconos dorados más chicos dentro del círculo para igualar a los ilustrados */
+.itin .ti .ic img[src*="iglesia"],.itin .ti .ic img[src*="tiara"]{max-width:64px;max-height:60px}
